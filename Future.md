@@ -1,0 +1,4 @@
+- [ ] Provide usage documentation
+- [ ] Improve the code quality and the documentation
+- [ ] Provide releases for other linux distributions (Arch, Fedora, ...)
+- [ ] Provide releases for other architectures (arm, ...)
