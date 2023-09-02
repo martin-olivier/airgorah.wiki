@@ -13,19 +13,19 @@ Then, you will need to install `airgorah` dependencies:
 ## Debian
 
 ```sh
-sudo apt install bash systemd dbus-x11 libgtk-4-dev libglib2.0-dev aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-common macchanger crunch
+sudo apt install build-essential bash systemd dbus-x11 libgtk-4-dev libglib2.0-dev aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-common macchanger crunch
 ```
 
 ## Fedora
 
 ```sh
-sudo dnf install bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
+sudo dnf install gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
 ```
 
 ## Arch Linux
 
 ```sh
-sudo pacman -S bash systemd dbus gtk4 glib2 aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
+sudo pacman -S base-devel bash systemd dbus gtk4 glib2 aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
 ```
 
 # 3. Install Airgorah
