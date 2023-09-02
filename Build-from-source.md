@@ -26,10 +26,10 @@ sudo dnf install bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng mdk4 i
 
 After those steps, you will be able to:
 
-- [Create a package and install it](packaging.md) (recommended)
-- [Build and install from crates.io](installation.md)
+- [Create a debian package and install it](#Debian-package) (recommended)
+- [Build and install from crates.io](#Crates-IO)
 
-## Build and install Airgorah - debian package
+## Debian package
 
 First, you will need to clone the project using the following command:
 
@@ -57,7 +57,7 @@ If you want to uninstall `airgorah` from your computer, enter the following comm
 sudo apt remove airgorah
 ```
 
-## Build and install Airgorah - crates.io
+## Crates IO
 
 To build and install `airgorah` from crates.io, you can use the following command:
 
