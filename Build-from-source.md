@@ -25,7 +25,7 @@ sudo dnf install gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng md
 ## Arch Linux
 
 ```sh
-sudo pacman -S base-devel bash systemd dbus gtk4 glib2 aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
+yay -S base-devel bash systemd dbus gtk4 glib2 aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
 ```
 
 # 3. Install Airgorah
