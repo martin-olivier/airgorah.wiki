@@ -10,7 +10,7 @@ curl https://sh.rustup.rs -sSf | sh
 
 Then, you will need to install `airgorah` dependencies:
 
-## Debian (Ubuntu, PopOS, Mint, Kali)
+## Debian
 
 ```sh
 sudo apt install bash systemd dbus-x11 libgtk-4-dev libglib2.0-dev aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-common macchanger crunch
