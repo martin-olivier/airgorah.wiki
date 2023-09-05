@@ -1,4 +1,4 @@
-## Post-installation
+# Post-installation
 
 After installing the installation package generated for your system, you will be able to see `airgorah` in your applications list.
 
@@ -16,11 +16,13 @@ If you have installed `airgorah` using `cargo install`, you will not be able to 
 sudo ~/.cargo/bin/airgorah
 ```
 
-## Permissions
+# Permissions
 
 Before the launch of the application, you will be asked to enter your password (through pkexec). This is because `airgorah` needs to run as root to be able to manage the network interfaces and uses inner tools like aircrack-ng suite.
 
-## Start
+# Windows
+
+## Interfaces window
 
 At the launch of the application, you will be presented with a list of the wireless network interfaces available on your system. You can select the one you want to use for future scans and attacks by clicking on it:
 
