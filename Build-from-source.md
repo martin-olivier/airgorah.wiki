@@ -1,6 +1,4 @@
-# Build from source
-
-## 1. Install Cargo
+# 1. Install Cargo
 
 To build the project, you will need to install [cargo](https://www.rust-lang.org/tools/install), the rust compiler:
 
@@ -8,36 +6,36 @@ To build the project, you will need to install [cargo](https://www.rust-lang.org
 curl https://sh.rustup.rs -sSf | sh
 ```
 
-## 2. Install Dependencies
+# 2. Install Dependencies
 
 Then, you will need to install `airgorah` dependencies:
 
-### Debian
+## Debian
 
 ```sh
 sudo apt install policykit-1 build-essential bash systemd dbus-x11 libgtk-4-dev libglib2.0-dev aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-common macchanger crunch
 ```
 
-### Fedora
+## Fedora
 
 ```sh
 sudo dnf install polkit gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng iproute iw gnome-terminal wireshark-cli macchanger
 ```
 
-### Arch Linux
+## Arch Linux
 
 ```sh
 yay -S polkit base-devel bash systemd dbus gtk4 glib2 aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
 ```
 
-## 3. Install Airgorah
+# 3. Install Airgorah
 
 After those steps, you will be able to:
 
 - [Create a debian package and install it](#Debian-package) (recommended)
 - [Build and install from crates.io](#Crates-IO)
 
-### Debian package
+## Debian package
 
 First, you will need to clone the project using the following command:
 
@@ -65,7 +63,7 @@ If you want to uninstall `airgorah` from your computer, enter the following comm
 sudo apt remove airgorah
 ```
 
-### Crates IO
+## Crates IO
 
 To build and install `airgorah` from crates.io, you can use the following command:
 
