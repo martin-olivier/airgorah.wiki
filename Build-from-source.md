@@ -19,7 +19,7 @@ sudo apt install policykit-1 build-essential bash systemd dbus-x11 libgtk-4-dev 
 ## Fedora
 
 ```sh
-sudo dnf install polkit gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
+sudo dnf install polkit gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng iproute iw gnome-terminal wireshark-cli macchanger
 ```
 
 ## Arch Linux
