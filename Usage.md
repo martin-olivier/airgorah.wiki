@@ -1,5 +1,3 @@
-# Usage
-
 ## Post-installation
 
 After installing the installation package generated for your system, you will be able to see `airgorah` in your applications list.
@@ -31,8 +29,8 @@ At the launch of the application, you will be presented with a list of the wirel
 After selecting an interface:
 
 - The chosen wireless card will be set to monitor mode
-- If enabled in the [settings](#settings), the network manager will be stopped
-- If enabled in the [settings](#settings), the MAC address of the wireless card will be changed
+- If enabled in the [settings](#settings-window), the network manager will be stopped
+- If enabled in the [settings](#settings-window), the MAC address of the wireless card will be changed
 - The scan will then automatically start
 
 You will be presented with a list of the wireless networks available around you:
