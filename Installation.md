@@ -5,19 +5,19 @@ You can find pre-built releases for `Debian`, `Fedora`, and `Arch Linux` based d
 ### Debian
 
 ```sh
-sudo apt install ~/Downloads/airgorah_0.4.0_amd64.deb
+sudo apt install ~/Downloads/airgorah_0.4.1_amd64.deb
 ```
 
 ### Fedora
 
 ```sh
-sudo dnf install ~/Downloads/airgorah_0.4.0_amd64.rpm
+sudo dnf install ~/Downloads/airgorah_0.4.1_amd64.rpm
 ```
 
 ### Arch Linux
 
 ```sh
-sudo pacman -U ~/Downloads/airgorah_0.4.0_amd64.pkg.tar.zst
+sudo pacman -U ~/Downloads/airgorah_0.4.1_amd64.pkg.tar.zst
 ```
 
 # From source
@@ -37,29 +37,29 @@ Then, you will need to install `airgorah` dependencies:
 ### Debian
 
 ```sh
-sudo apt install policykit-1 build-essential bash systemd dbus-x11 libgtk-4-dev libglib2.0-dev aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-common macchanger crunch
+sudo apt install policykit-1 build-essential bash systemd dbus-x11 libgtk-4-dev libglib2.0-dev aircrack-ng iproute2 iw xfce4-terminal wireshark-common macchanger mdk4 crunch
 ```
 
 ### Fedora
 
 ```sh
-sudo dnf install polkit gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng iproute iw gnome-terminal wireshark-cli macchanger
+sudo dnf install polkit gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng iproute iw xfce4-terminal wireshark-cli macchanger
 ```
 
 ### Arch Linux
 
 ```sh
-yay -S polkit base-devel bash systemd dbus gtk4 glib2 aircrack-ng mdk4 iproute2 iw gnome-terminal wireshark-cli macchanger crunch
+sudo pacman -S polkit base-devel bash systemd dbus gtk4 glib2 aircrack-ng iproute2 iw xfce4-terminal wireshark-cli macchanger mdk4 crunch
 ```
 
 ## 3. Install Airgorah
 
 After those steps, you will be able to:
 
-- [Create a debian package and install it](#Debian-package) (recommended)
+- [Create a package and install it](#Package) (recommended)
 - [Build and install from crates.io](#Crates-IO)
 
-### Debian package
+### Package
 
 First, you will need to clone the project using the following command:
 
