@@ -30,73 +30,93 @@ To build the project, you will need to install [cargo](https://www.rust-lang.org
 curl https://sh.rustup.rs -sSf | sh
 ```
 
-## 2. Install Dependencies
+## 2. Install Build Dependencies
 
-Then, you will need to install `airgorah` dependencies:
+Then, you will need to install the following build dependencies:
 
 ### Debian
 
 ```sh
-sudo apt install policykit-1 build-essential bash systemd dbus-x11 libgtk-4-dev libglib2.0-dev aircrack-ng iproute2 iw xfce4-terminal wireshark-common macchanger mdk4 crunch
+sudo apt install build-essential libgtk-4-dev libglib2.0-dev ruby ruby-dev rubygems libarchive-tools
 ```
 
 ### Fedora
 
 ```sh
-sudo dnf install polkit gcc bash systemd dbus-x11 gtk4-devel glib2-devel aircrack-ng iproute iw xfce4-terminal wireshark-cli macchanger
+sudo dnf install gcc gtk4-devel glib2-devel ruby-devel rpm-build
 ```
 
 ### Arch Linux
 
 ```sh
-sudo pacman -S polkit base-devel bash systemd dbus gtk4 glib2 aircrack-ng iproute2 iw xfce4-terminal wireshark-cli macchanger mdk4 crunch
+sudo pacman -S base-devel gtk4 glib2 ruby
 ```
 
-## 3. Install Airgorah
+## 3. Build Airgorah
 
-After those steps, you will be able to:
+First, you will need to install `fpm` to generate packages:
 
-- [Create a package and install it](#Package) (recommended)
-- [Build and install from crates.io](#Crates-IO)
+```sh
+sudo gem install fpm
+```
 
-### Package
-
-First, you will need to clone the project using the following command:
+Then, you will need to clone the project using the following command:
 
 ```sh
 git clone https://github.com/martin-olivier/airgorah.git
 cd airgorah
 ```
 
-Then, you will be able to create a `debian` package by running the following commands:
+Then, you will be able to build the project with the following commands:
 
 ```sh
-cargo install cargo-deb
-cargo deb
+cargo build --release
 ```
 
-After those commands, a `.deb` package will be created in the `target/debian` folder. You can install it with the following command:
+## 4. Package Airgorah
+
+Then, you will be able to create a package for a specific distribution by running the following commands:
+
+### Debian
 
 ```sh
-sudo apt install <path_to_deb_package>
+fpm -t deb -p airgorah.deb --architecture native 
+          --depends policykit-1
+          --depends "libgtk-4-1 (>= 4.6.0)"
+          --depends dbus-x11
+          --depends wireshark-common
+          --depends iproute2
+          --depends mdk4
+          --depends crunch
 ```
 
-If you want to uninstall `airgorah` from your computer, enter the following command:
+### Fedora
 
 ```sh
-sudo apt remove airgorah
+fpm -t rpm -p airgorah.rpm --architecture native
+          --depends polkit
+          --depends "gtk4-devel >= 4.6.0"
+          --depends dbus-x11
+          --depends wireshark-cli
+          --depends iproute
 ```
 
-### Crates IO
-
-To build and install `airgorah` from crates.io, you can use the following command:
+### Arch Linux
 
 ```sh
-cargo install airgorah
+fpm -t pacman -p airgorah.pkg.tar.zst --architecture native
+          --depends polkit
+          --depends "gtk4 (>= 4.6.0)"
+          --depends dbus
+          --depends wireshark-cli
+          --depends iproute2
+          --depends mdk4
 ```
 
-If you want to uninstall `airgorah` from your computer, enter the following command:
+## 5. Install Airgorah
+
+After those commands, a package will be created in you current folder. You can install it with the following command:
 
 ```sh
-cargo uninstall airgorah
+sudo apt install <path_to_package>
 ```
