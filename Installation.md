@@ -124,8 +124,4 @@ fpm -t pacman -p airgorah.pkg.tar.zst --architecture native
 
 ## 5. Install Airgorah
 
-After those commands, a package will be created in you current folder. You can install it with the following command:
-
-```sh
-sudo apt install <path_to_package>
-```
+After those commands, a package will be created in you current folder. You can install it using your package manager.
