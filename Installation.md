@@ -1,23 +1,32 @@
 # From releases
 
-You can find pre-built releases for `Debian`, `Fedora`, and `Arch Linux` based distributions [here](https://github.com/martin-olivier/airgorah/releases/latest). You will just need to download the package for your distribution and install it with the following command:
+You can find pre-built releases for `Debian`, `RedHat`, and `Arch Linux` based distributions [here](https://github.com/martin-olivier/airgorah/releases/latest).
+
+Support for `x86_64` and `aarch64` architectures is available.
+
+To know the architecture of your system, enter the following command:
+```
+uname -i
+```
+
+You will just need to download the package for your distribution / architecture and install it with the following command:
 
 ### Debian
 
 ```sh
-sudo apt install ~/Downloads/airgorah_0.4.1_amd64.deb
+sudo apt install ~/Downloads/airgorah_$(uname -i).deb
 ```
 
 ### Fedora
 
 ```sh
-sudo dnf install ~/Downloads/airgorah_0.4.1_amd64.rpm
+sudo dnf install ~/Downloads/airgorah_$(uname -i).rpm
 ```
 
 ### Arch Linux
 
 ```sh
-sudo pacman -U ~/Downloads/airgorah_0.4.1_amd64.pkg.tar.zst
+sudo pacman -U ~/Downloads/airgorah_$(uname -i).pkg.tar.zst
 ```
 
 # From source
@@ -37,7 +46,7 @@ Then, you will need to install the following build dependencies:
 ### Debian
 
 ```sh
-sudo apt install build-essential libgtk-4-dev libglib2.0-dev ruby ruby-dev rubygems libarchive-tools
+sudo apt install build-essential libgtk-4-dev libglib2.0-dev ruby ruby-dev rubygems rpm libarchive-tools
 ```
 
 ### Fedora
@@ -49,7 +58,7 @@ sudo dnf install gcc gtk4-devel glib2-devel ruby-devel rpm-build
 ### Arch Linux
 
 ```sh
-sudo pacman -S base-devel gtk4 glib2 ruby
+sudo pacman -S base-devel gtk4 glib2 ruby rpm-tools
 ```
 
 ## 3. Build Airgorah
