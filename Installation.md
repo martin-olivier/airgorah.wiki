@@ -9,24 +9,24 @@ To know the architecture of your system, enter the following command:
 uname -i
 ```
 
-You will just need to download the package for your distribution / architecture and install it with the following command:
+You will just need to download the package for your distribution / architecture and install it using your distro's package manager:
 
 ### Debian
 
 ```sh
-sudo apt install ~/Downloads/airgorah_$(uname -i).deb
+sudo apt install ~/Downloads/airgorah_X.X.X_arch.deb
 ```
 
 ### Fedora
 
 ```sh
-sudo dnf install ~/Downloads/airgorah_$(uname -i).rpm
+sudo dnf install ~/Downloads/airgorah_X.X.X_arch.rpm
 ```
 
 ### Arch Linux
 
 ```sh
-sudo pacman -U ~/Downloads/airgorah_$(uname -i).pkg.tar.zst
+sudo pacman -U ~/Downloads/airgorah_X.X.X_arch.pkg.tar.zst
 ```
 
 # From source
@@ -124,4 +124,4 @@ fpm -t pacman -p airgorah.pkg.tar.zst --architecture native
 
 ## 5. Install Airgorah
 
-After those commands, a package will be created in you current folder. You can install it using your package manager.
+After those commands, a package will be created in you current folder. You can install it using your distro's package manager.
