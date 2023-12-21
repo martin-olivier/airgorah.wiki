@@ -69,7 +69,7 @@ First, you will need to install `fpm` to generate packages:
 sudo gem install fpm
 ```
 
-Then, you will need to clone the project using the following command:
+Then, you will need to clone the project and jump to its directory using the following command:
 
 ```sh
 git clone https://github.com/martin-olivier/airgorah.git
