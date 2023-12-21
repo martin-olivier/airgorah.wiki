@@ -14,19 +14,19 @@ You will just need to download the package for your distribution / architecture 
 ### Debian
 
 ```sh
-sudo apt install ~/Downloads/airgorah_X.X.X_arch.deb
+sudo apt update && sudo apt install ~/Downloads/airgorah_X.X.X_arch.deb
 ```
 
 ### Fedora
 
 ```sh
-sudo dnf install ~/Downloads/airgorah_X.X.X_arch.rpm
+sudo dnf update && sudo dnf install ~/Downloads/airgorah_X.X.X_arch.rpm
 ```
 
 ### Arch Linux
 
 ```sh
-sudo pacman -U ~/Downloads/airgorah_X.X.X_arch.pkg.tar.zst
+sudo pacman -Syu && sudo pacman -U ~/Downloads/airgorah_X.X.X_arch.pkg.tar.zst
 ```
 
 # From source
@@ -89,36 +89,36 @@ Then, you will be able to create a package for a specific distribution by runnin
 ### Debian
 
 ```sh
-fpm -t deb -p airgorah.deb --architecture native 
-          --depends policykit-1
-          --depends "libgtk-4-1 (>= 4.6.0)"
-          --depends dbus-x11
-          --depends wireshark-common
-          --depends iproute2
-          --depends mdk4
+fpm -t deb -p airgorah.deb --architecture native \
+          --depends policykit-1 \
+          --depends "libgtk-4-1 (>= 4.6.0)" \
+          --depends dbus-x11 \
+          --depends wireshark-common \
+          --depends iproute2 \
+          --depends mdk4 \
           --depends crunch
 ```
 
 ### Fedora
 
 ```sh
-fpm -t rpm -p airgorah.rpm --architecture native
-          --depends polkit
-          --depends "gtk4-devel >= 4.6.0"
-          --depends dbus-x11
-          --depends wireshark-cli
+fpm -t rpm -p airgorah.rpm --architecture native \
+          --depends polkit \
+          --depends "gtk4-devel >= 4.6.0" \
+          --depends dbus-x11 \
+          --depends wireshark-cli \
           --depends iproute
 ```
 
 ### Arch Linux
 
 ```sh
-fpm -t pacman -p airgorah.pkg.tar.zst --architecture native
-          --depends polkit
-          --depends "gtk4 (>= 4.6.0)"
-          --depends dbus
-          --depends wireshark-cli
-          --depends iproute2
+fpm -t pacman -p airgorah.pkg.tar.zst --architecture native \
+          --depends polkit \
+          --depends "gtk4 (>= 4.6.0)" \
+          --depends dbus \
+          --depends wireshark-cli \
+          --depends iproute2 \
           --depends mdk4
 ```
 
