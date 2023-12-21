@@ -10,12 +10,6 @@ If you prefer to run it from the command line, you can do so by running:
 pkexec airgorah
 ```
 
-If you have installed `airgorah` using `cargo install`, you will not be able to see it in your applications list but you can launch it by running:
-
-```sh
-sudo ~/.cargo/bin/airgorah
-```
-
 # Permissions
 
 Before the launch of the application, you will be asked to enter your password (through pkexec). This is because `airgorah` needs to run as root to be able to manage the network interfaces and uses inner tools like aircrack-ng suite.
