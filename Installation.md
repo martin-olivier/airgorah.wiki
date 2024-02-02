@@ -52,13 +52,13 @@ sudo apt install build-essential libgtk-4-dev libglib2.0-dev ruby ruby-dev rubyg
 ### Fedora
 
 ```sh
-sudo dnf install gcc gtk4-devel glib2-devel ruby-devel rpm-build
+sudo dnf install git gcc gtk4-devel glib2-devel ruby-devel rpm-build
 ```
 
 ### Arch Linux
 
 ```sh
-sudo pacman -S base-devel gtk4 glib2 ruby rpm-tools
+sudo pacman -S git base-devel gtk4 glib2 ruby rpm-tools
 ```
 
 ## 3. Build Airgorah
