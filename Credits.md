@@ -1,6 +1,6 @@
 ## Software
 
-This software is under MIT licence
+This software is distributed under `MIT licence`
 
 Copyright (c) 2024 Martin Olivier
 
@@ -14,4 +14,4 @@ Copyright (c) 2024 Martin Olivier
 
 ## Vendors
 
-https://maclookup.app/
+https://maclookup.app
