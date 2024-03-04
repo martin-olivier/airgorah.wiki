@@ -1,8 +1,8 @@
-## Airgorah
+## Software
 
 This software is under MIT licence
 
-Copyright (c) 2023 Martin Olivier
+Copyright (c) 2024 Martin Olivier
 
 ## Icons
 
