@@ -1,32 +1,33 @@
 # From releases
 
-You can find pre-built releases for `Debian`, `RedHat`, and `Arch Linux` based distributions [here](https://github.com/martin-olivier/airgorah/releases/latest).
+Pre-built releases for `Debian`, `RedHat`, and `ArchLinux` based distributions are available [here](https://github.com/martin-olivier/airgorah/releases/latest).
 
 Support for `x86_64` and `aarch64` architectures is available.
 
-To know the architecture of your system, enter the following command:
-```
-uname -i
-```
-
-You will just need to download the package for your distribution / architecture and install it using your distro's package manager:
+To download and install `airgorah` from pre-built releases, you will just need to use the following command:
 
 ### Debian
 
 ```sh
-sudo apt update && sudo apt install ~/Downloads/airgorah_X.X.X_arch.deb
+wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.0/airgorah_0.7.0_`arch`.deb && \
+sudo apt update && \
+sudo apt install ./airgorah_0.7.0_`arch`.deb
 ```
 
-### Fedora
+### RedHat
 
 ```sh
-sudo dnf update && sudo dnf install ~/Downloads/airgorah_X.X.X_arch.rpm
+wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.0/airgorah_0.7.0_`arch`.rpm && \
+sudo dnf update && \
+sudo dnf install ./airgorah_0.7.0_`arch`.rpm
 ```
 
-### Arch Linux
+### ArchLinux
 
 ```sh
-sudo pacman -Syu && sudo pacman -U ~/Downloads/airgorah_X.X.X_arch.pkg.tar.zst
+wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.0/airgorah_0.7.0_`arch`.pkg.tar.zst && \
+sudo pacman -Syu && \
+sudo pacman -U ./airgorah_0.7.0_`arch`.pkg.tar.zst
 ```
 
 # From source
