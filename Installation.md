@@ -43,18 +43,20 @@ git clone https://github.com/martin-olivier/airgorah.git && cd airgorah
 ## 2. Build docker image
 
 ```sh
-docker
+docker build . -t airgorah_builder
 ```
 
 ## 3. Run docker image
 
 ```sh
-docker
+docker run --rm -v $PWD:/workspace airgorah_builder
 ```
 
 After this step, you will be able to see the packages inside `airgorah` directory:
 ```
-...
+├── airgorah_x86_64.deb
+├── airgorah_x86_64.pkg.tar.zst
+└── airgorah_x86_64.rpm
 ```
 
 ## 4. Install Airgorah
