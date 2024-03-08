@@ -9,25 +9,25 @@ To download and install `airgorah` from pre-built releases, you will just need t
 ### Debian
 
 ```sh
-wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.0/airgorah_0.7.0_`arch`.deb && \
+wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.1/airgorah_0.7.1_`arch`.deb && \
 sudo apt update && \
-sudo apt install ./airgorah_0.7.0_`arch`.deb
+sudo apt install ./airgorah_0.7.1_`arch`.deb
 ```
 
 ### RedHat
 
 ```sh
-wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.0/airgorah_0.7.0_`arch`.rpm && \
+wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.1/airgorah_0.7.1_`arch`.rpm && \
 sudo dnf update && \
-sudo dnf install ./airgorah_0.7.0_`arch`.rpm
+sudo dnf install ./airgorah_0.7.1_`arch`.rpm
 ```
 
 ### ArchLinux
 
 ```sh
-wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.0/airgorah_0.7.0_`arch`.pkg.tar.zst && \
+wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.1/airgorah_0.7.1_`arch`.pkg.tar.zst && \
 sudo pacman -Syu && \
-sudo pacman -U ./airgorah_0.7.0_`arch`.pkg.tar.zst
+sudo pacman -U ./airgorah_0.7.1_`arch`.pkg.tar.zst
 ```
 
 # From source
