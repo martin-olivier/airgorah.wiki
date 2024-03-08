@@ -52,12 +52,14 @@ docker build . -t airgorah_builder
 docker run --rm -v $PWD:/workspace airgorah_builder
 ```
 
-After this step, you will be able to see the packages inside `airgorah` directory:
+After this step, you will be able to see the installation packages in your current directory:
 ```
 ├── airgorah_x86_64.deb
 ├── airgorah_x86_64.pkg.tar.zst
 └── airgorah_x86_64.rpm
 ```
+
+> The raw binary is located at `target/release/airgorah`
 
 ## 4. Install Airgorah
 
