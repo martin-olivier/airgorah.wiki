@@ -1,6 +1,6 @@
 ## Software
 
-This software is distributed under `MIT licence`
+This software is distributed under `MIT` licence
 
 Copyright (c) 2024 Martin Olivier
 
