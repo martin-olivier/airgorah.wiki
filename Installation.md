@@ -32,7 +32,7 @@ sudo pacman -U ./airgorah_0.7.1_`arch`.pkg.tar.zst
 
 # From source
 
-To build the project, you will just need to have [docker](https://docs.docker.com/engine/install/ubuntu/#installation-methods) installed.
+To build the project, you will just need to have [docker](https://docs.docker.com/engine/install/ubuntu/#installation-methods) installed and running.
 
 ## 1. Clone the repository
 
