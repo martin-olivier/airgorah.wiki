@@ -10,6 +10,8 @@ If you prefer to run it from the command line, you can do so by running:
 pkexec airgorah
 ```
 
+> ⚠️ If you are running on a linux distribution `without systemd` (`Alpine`, `Void`, `Artix`, ...), you may have to manually kill services that could interfere with network cards management before launching the application, for example `wpa_supplicant` or `dhcpcd`.
+
 # Permissions
 
 Before the launch of the application, you will be asked to enter your password (through pkexec). This is because `airgorah` needs to run as root to be able to manage the network interfaces and uses inner tools like aircrack-ng suite.
