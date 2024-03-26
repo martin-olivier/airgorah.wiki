@@ -14,7 +14,7 @@ pkexec airgorah
 
 # Permissions
 
-Before the launch of the application, you will be asked to enter your password (through pkexec). This is because `airgorah` needs to run as root to be able to manage the network interfaces and uses inner tools like aircrack-ng suite.
+Before the launch of the application, you will be asked to enter your password (through `pkexec`). This is because `airgorah` needs to run as root to be able to manage the network interfaces and uses inner tools like `aircrack-ng` suite.
 
 # Windows
 
