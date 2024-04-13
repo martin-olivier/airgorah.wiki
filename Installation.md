@@ -6,7 +6,7 @@ Support for `x86_64` and `aarch64` architectures is available.
 
 To download and install `airgorah` from pre-built releases, you will just need to use the following command:
 
-### Debian
+### Debian (Ubuntu, Kali, ParrotOS, PopOS, Linux Mint)
 
 ```sh
 wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.1/airgorah_0.7.1_`arch`.deb && \
@@ -14,7 +14,7 @@ sudo apt update && \
 sudo apt install ./airgorah_0.7.1_`arch`.deb
 ```
 
-### RedHat
+### RedHat (Fedora, CentOS, Oracle Linux)
 
 ```sh
 wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.1/airgorah_0.7.1_`arch`.rpm && \
@@ -22,7 +22,7 @@ sudo dnf update && \
 sudo dnf install ./airgorah_0.7.1_`arch`.rpm
 ```
 
-### ArchLinux
+### ArchLinux (Manjaro, EndeavourOS, Artix Linux)
 
 ```sh
 wget https://github.com/martin-olivier/airgorah/releases/download/v0.7.1/airgorah_0.7.1_`arch`.pkg.tar.zst && \
@@ -63,19 +63,19 @@ After this step, you will be able to see the installation packages in your curre
 
 ## 4. Install Airgorah
 
-### Debian
+### Debian (Ubuntu, Kali, ParrotOS, PopOS, Linux Mint)
 
 ```sh
 sudo apt update && sudo apt install ./airgorah_`arch`.deb
 ```
 
-### RedHat
+### RedHat (Fedora, CentOS, Oracle Linux)
 
 ```sh
 sudo dnf update && sudo dnf install ./airgorah_`arch`.rpm
 ```
 
-### ArchLinux
+### ArchLinux (Manjaro, EndeavourOS, Artix Linux)
 
 ```sh
 sudo pacman -Syu && sudo pacman -U ./airgorah_`arch`.pkg.tar.zst
