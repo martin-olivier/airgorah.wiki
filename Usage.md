@@ -7,14 +7,10 @@ After installing the installation package generated for your system, you will be
 If you prefer to run it from the command line, you can do so by running:
 
 ```sh
-pkexec airgorah
+airgorah
 ```
 
-> ⚠️ If you are running on a linux distribution `without systemd` (`Alpine`, `Void`, `Artix`, ...), you may have to manually kill services that could interfere with network cards management before launching the application, for example `wpa_supplicant` or `dhcpcd`.
-
-# Permissions
-
-Before the launch of the application, you will be asked to enter your password (through `pkexec`). This is because `airgorah` needs to run as root to be able to manage the network interfaces and uses inner tools like `aircrack-ng` suite.
+> ⚠️ If you are running on a linux distribution `without systemd` (`Alpine`, `Void`, `Artix`, ...), you may have to manually kill services that could interfere with network cards management before launching the application.
 
 # Windows
 
@@ -145,4 +141,4 @@ At this point, you can choose to close `airgorah` and the decryption will contin
 
 On this window, you can change the settings of `airgorah`.
 
-The settings are saved in the `/etc/airgorah/config.toml` file.
+The settings are saved in the `.config/airgorah/config.toml` file.
