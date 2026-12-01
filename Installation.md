@@ -32,24 +32,19 @@ sudo pacman -U ./airgorah_0.9.0_`arch`.pkg.tar.zst
 
 # From source
 
-To build the project, you will just need to have [docker](https://docs.docker.com/engine/install/ubuntu/#installation-methods) installed and running.
+To build the project, you will just need to have [docker](https://docs.docker.com/engine/install/ubuntu/#installation-methods) installed and running (Docker Desktop, or Docker Engine 23+ with the buildx plugin).
 
 ## 1. Clone the repository
 
 ```sh
-git clone https://github.com/martin-olivier/airgorah.git && cd airgorah
+git clone https://github.com/martin-olivier/airgorah.git
+cd airgorah
 ```
 
-## 2. Build docker image
+## 2. Build the packages
 
 ```sh
-docker build . -t airgorah_builder
-```
-
-## 3. Run docker image
-
-```sh
-docker run --rm -v $PWD:/workspace airgorah_builder
+docker build --output . .
 ```
 
 After this step, you will be able to see the installation packages in your current directory:
