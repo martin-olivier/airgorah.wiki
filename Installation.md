@@ -54,8 +54,6 @@ After this step, you will be able to see the installation packages in your curre
 └── airgorah_x86_64.rpm
 ```
 
-> The raw binary is located at `target/release/airgorah`
-
 ## 4. Install Airgorah
 
 ### Debian (Ubuntu, Kali, ParrotOS, PopOS, Linux Mint)
